@@ -1,2 +1,5 @@
 __pycache__/
 data/raw_reviews.csv 
+
+data/processed/
+.vscode/
