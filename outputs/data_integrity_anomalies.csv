@@ -1,0 +1,88 @@
+assignment_id,garment_id,issue_type,details
+ASN-01273,GAR-0850,Duplicate Assignment,Duplicate entry for REV-0502 on 2026-10-21
+ASN-04117,GAR-1094,Duplicate Assignment,Duplicate entry for REV-0253 on 2026-09-13
+ASN-04720,GAR-1080,Duplicate Assignment,Duplicate entry for REV-0317 on 2026-08-30
+ASN-07804,GAR-1059,Duplicate Assignment,Duplicate entry for REV-0278 on 2026-10-12
+ASN-08443,GAR-1046,Duplicate Assignment,Duplicate entry for REV-0532 on 2026-10-14
+ASN-08529,GAR-0895,Duplicate Assignment,Duplicate entry for REV-0246 on 2026-09-13
+ASN-09066,GAR-1094,Duplicate Assignment,Duplicate entry for REV-0426 on 2026-09-30
+ASN-09603,GAR-0820,Duplicate Assignment,Duplicate entry for REV-0424 on 2026-09-12
+ASN-09608,GAR-0820,Duplicate Assignment,Duplicate entry for REV-0475 on 2026-09-29
+ASN-10450,GAR-0862,Duplicate Assignment,Duplicate entry for REV-0115 on 2026-08-16
+ASN-11807,GAR-0868,Duplicate Assignment,Duplicate entry for REV-0165 on 2026-10-06
+ASN-11916,GAR-0860,Duplicate Assignment,Duplicate entry for REV-0186 on 2026-08-20
+ASN-12160,GAR-1078,Duplicate Assignment,Duplicate entry for REV-0358 on 2026-08-18
+ASN-12482,GAR-0872,Duplicate Assignment,Duplicate entry for REV-0560 on 2026-10-26
+ASN-12655,GAR-0875,Duplicate Assignment,Duplicate entry for REV-0125 on 2026-08-07
+ASN-13018,GAR-1081,Duplicate Assignment,Duplicate entry for REV-0035 on 2026-10-24
+ASN-13140,GAR-1078,Duplicate Assignment,Duplicate entry for REV-0120 on 2026-09-26
+ASN-13157,GAR-1094,Duplicate Assignment,Duplicate entry for REV-0400 on 2026-09-02
+ASN-13421,GAR-1078,Duplicate Assignment,Duplicate entry for REV-0156 on 2026-10-17
+ASN-14067,GAR-1110,Duplicate Assignment,Duplicate entry for REV-0449 on 2026-08-22
+ASN-14716,GAR-1095,Duplicate Assignment,Duplicate entry for REV-0090 on 2026-08-31
+ASN-14812,GAR-1094,Duplicate Assignment,Duplicate entry for REV-0428 on 2026-09-02
+ASN-15291,GAR-1059,Duplicate Assignment,Duplicate entry for REV-0125 on 2026-08-20
+ASN-15793,GAR-1078,Duplicate Assignment,Duplicate entry for REV-0435 on 2026-10-08
+ASN-15833,GAR-1077,Duplicate Assignment,Duplicate entry for REV-0232 on 2026-09-11
+ASN-16470,GAR-1077,Duplicate Assignment,Duplicate entry for REV-0231 on 2026-08-25
+ASN-17218,GAR-0864,Duplicate Assignment,Duplicate entry for REV-0575 on 2026-10-02
+ASN-17954,GAR-0936,Duplicate Assignment,Duplicate entry for REV-0255 on 2026-08-26
+ASN-18162,GAR-1094,Duplicate Assignment,Duplicate entry for REV-0287 on 2026-08-05
+ASN-18163,GAR-0868,Duplicate Assignment,Duplicate entry for REV-0073 on 2026-09-23
+ASN-18240,GAR-0862,Duplicate Assignment,Duplicate entry for REV-0266 on 2026-08-22
+ASN-18499,GAR-0936,Duplicate Assignment,Duplicate entry for REV-0199 on 2026-10-24
+ASN-19041,GAR-1077,Duplicate Assignment,Duplicate entry for REV-0420 on 2026-10-25
+ASN-19322,GAR-1081,Duplicate Assignment,Duplicate entry for REV-0073 on 2026-09-11
+ASN-19352,GAR-1081,Duplicate Assignment,Duplicate entry for REV-0395 on 2026-10-25
+ASN-19602,GAR-0879,Duplicate Assignment,Duplicate entry for REV-0465 on 2026-08-23
+ASN-19897,GAR-0862,Duplicate Assignment,Duplicate entry for REV-0356 on 2026-08-03
+ASN-20083,GAR-1094,Duplicate Assignment,Duplicate entry for REV-0072 on 2026-08-12
+ASN-20398,GAR-0862,Duplicate Assignment,Duplicate entry for REV-0583 on 2026-08-27
+ASN-20453,GAR-0945,Duplicate Assignment,Duplicate entry for REV-0567 on 2026-09-05
+ASN-21303,GAR-1092,Duplicate Assignment,Duplicate entry for REV-0587 on 2026-10-05
+ASN-21562,GAR-1077,Duplicate Assignment,Duplicate entry for REV-0538 on 2026-09-03
+ASN-21614,GAR-0863,Duplicate Assignment,Duplicate entry for REV-0362 on 2026-08-29
+ASN-21658,GAR-1008,Duplicate Assignment,Duplicate entry for REV-0306 on 2026-08-05
+ASN-21722,GAR-0872,Duplicate Assignment,Duplicate entry for REV-0475 on 2026-09-13
+ASN-21983,GAR-0862,Duplicate Assignment,Duplicate entry for REV-0310 on 2026-08-19
+ASN-22003,GAR-0833,Duplicate Assignment,Duplicate entry for REV-0504 on 2026-09-28
+ASN-22084,GAR-0850,Duplicate Assignment,Duplicate entry for REV-0107 on 2026-10-05
+ASN-22303,GAR-1077,Duplicate Assignment,Duplicate entry for REV-0314 on 2026-09-12
+ASN-22459,GAR-0862,Duplicate Assignment,Duplicate entry for REV-0345 on 2026-09-16
+ASN-22503,GAR-1033,Duplicate Assignment,Duplicate entry for REV-0535 on 2026-09-10
+ASN-22518,GAR-0850,Duplicate Assignment,Duplicate entry for REV-0533 on 2026-08-18
+ASN-22982,GAR-1078,Duplicate Assignment,Duplicate entry for REV-0106 on 2026-09-21
+ASN-23143,GAR-1094,Duplicate Assignment,Duplicate entry for REV-0010 on 2026-09-26
+ASN-11728,GAR-0960,Duplicate Assignment,Duplicate entry for REV-0519 on 2026-08-11
+ASN-22243,GAR-0357,Duplicate Assignment,Duplicate entry for REV-0596 on 2026-08-06
+ASN-13399,GAR-0927,Duplicate Assignment,Duplicate entry for REV-0018 on 2026-09-09
+ASN-21119,GAR-0831,Duplicate Assignment,Duplicate entry for REV-0519 on 2026-08-26
+ASN-16939,GAR-0935,Duplicate Assignment,Duplicate entry for REV-0443 on 2026-08-16
+ASN-16802,GAR-0834,Duplicate Assignment,Duplicate entry for REV-0537 on 2026-10-27
+ASN-12979,GAR-0829,Duplicate Assignment,Duplicate entry for REV-0126 on 2026-09-12
+ASN-15383,GAR-0936,Duplicate Assignment,Duplicate entry for REV-0111 on 2026-10-14
+ASN-09061,GAR-0038,Duplicate Assignment,Duplicate entry for REV-0030 on 2026-08-15
+ASN-20301,GAR-0945,Duplicate Assignment,Duplicate entry for REV-0374 on 2026-09-21
+ASN-01501,GAR-1003,Timestamp Inversion,Submitted (2026-10-25) before assigned (2026-10-27)
+ASN-02184,GAR-0872,Timestamp Inversion,Submitted (2026-10-11) before assigned (2026-10-13)
+ASN-02453,GAR-0820,Timestamp Inversion,Submitted (2026-08-30) before assigned (2026-09-01)
+ASN-09323,GAR-0999,Timestamp Inversion,Submitted (2026-08-05) before assigned (2026-08-07)
+ASN-09389,GAR-0895,Timestamp Inversion,Submitted (2026-10-11) before assigned (2026-10-13)
+ASN-09615,GAR-0868,Timestamp Inversion,Submitted (2026-09-02) before assigned (2026-09-04)
+ASN-12653,GAR-0875,Timestamp Inversion,Submitted (2026-10-17) before assigned (2026-10-19)
+ASN-14625,GAR-1081,Timestamp Inversion,Submitted (2026-10-12) before assigned (2026-10-14)
+ASN-14736,GAR-0349,Timestamp Inversion,Submitted (2026-09-22) before assigned (2026-09-24)
+ASN-15229,GAR-0831,Timestamp Inversion,Submitted (2026-07-31) before assigned (2026-08-02)
+ASN-16937,GAR-0984,Timestamp Inversion,Submitted (2026-09-02) before assigned (2026-09-04)
+ASN-20057,GAR-0895,Timestamp Inversion,Submitted (2026-09-08) before assigned (2026-09-10)
+ASN-20651,GAR-0873,Timestamp Inversion,Submitted (2026-09-07) before assigned (2026-09-09)
+ASN-23288,GAR-0862,Timestamp Inversion,Submitted (2026-10-08) before assigned (2026-10-10)
+ASN-23370,GAR-0884,Timestamp Inversion,Submitted (2026-08-28) before assigned (2026-08-30)
+ASN-00737,GAR-9999,Orphan SKU,garment_id missing from master garments table
+ASN-00782,GAR-9999,Orphan SKU,garment_id missing from master garments table
+ASN-04570,GAR-9999,Orphan SKU,garment_id missing from master garments table
+ASN-09468,GAR-9999,Orphan SKU,garment_id missing from master garments table
+ASN-09527,GAR-9999,Orphan SKU,garment_id missing from master garments table
+ASN-15834,GAR-9999,Orphan SKU,garment_id missing from master garments table
+ASN-16694,GAR-9999,Orphan SKU,garment_id missing from master garments table
+ASN-18741,GAR-9999,Orphan SKU,garment_id missing from master garments table
