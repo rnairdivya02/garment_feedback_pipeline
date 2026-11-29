@@ -1,0 +1,4 @@
+reliability_tier,total_assignments,avg_turnaround_days,missing_rate_pct
+Gold,7299,5.55,4.8
+Probation,3039,5.56,4.0
+Standard,13134,5.5,5.2
