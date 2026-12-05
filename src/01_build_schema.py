@@ -31,26 +31,70 @@ def build_relational_tables():
     )
 
     # Drop rows with missing garment metadata
-    df = df.dropna(subset=["clothing_id", "department", "garment_class"]).copy()
+    df = df.dropna(subset=["clothing_id"]).copy()
     df["clothing_id"] = df["clothing_id"].astype(int)
 
+    # Identify garment metadata inconsistencies
+    metadata_columns = ["division", "department", "garment_class"]
+
+    metadata_counts = (
+        df.groupby("clothing_id")[metadata_columns]
+        .nunique(dropna=False)
+    )
+
+    inconsistent_garments = metadata_counts[
+        (metadata_counts > 1).any(axis=1)
+    ].copy()
+
+    inconsistent_garments.to_csv(
+        os.path.join(OUT_DIR, "garment_metadata_audit.csv")
+    )
+
+    print(
+        f"Garment metadata conflicts identified: "
+        f"{len(inconsistent_garments)}"
+    )
+
     # 1. GARMENTS TABLE (Unique SKUs)
+
+    metadata_columns = ["division", "department", "garment_class"]
+
+    def resolve_metadata(series):
+        values = series.dropna().astype(str).unique()
+
+        if len(values) == 0:
+            return "Unknown"
+        elif len(values) > 1:
+            return "Conflicting"
+        else:
+            return values[0]
+
+
     garments = (
-        df[["clothing_id", "division", "department", "garment_class"]]
-        .drop_duplicates(subset=["clothing_id"])
-        .copy()
+        df.groupby("clothing_id")[metadata_columns]
+        .agg(resolve_metadata)
+        .reset_index()
     )
-    garments["garment_id"] = garments["clothing_id"].apply(lambda x: f"GAR-{x:04d}")
+
+    garments["garment_id"] = garments["clothing_id"].apply(
+        lambda x: f"GAR-{x:04d}"
+    )
+
     garments["sample_size"] = np.random.choice(
-        ["XS", "S", "M", "L", "XL"], size=len(garments), p=[0.1, 0.25, 0.35, 0.2, 0.1]
+        ["XS", "S", "M", "L", "XL"],
+        size=len(garments),
+        p=[0.1, 0.25, 0.35, 0.2, 0.1]
     )
+
     garments["sample_status"] = np.random.choice(
         ["Available", "Assigned", "Returned", "Damaged"],
         size=len(garments),
-        p=[0.45, 0.30, 0.20, 0.05],
+        p=[0.45, 0.30, 0.20, 0.05]
     )
+
     garments = garments[
-        ["garment_id", "clothing_id", "division", "department", "garment_class", "sample_size", "sample_status"]
+        ["garment_id", "clothing_id", "division", "department",
+        "garment_class", "sample_size", "sample_status"]
     ]
 
     # 2. REVIEWERS TABLE (Simulate 600 recurring panel reviewers)
