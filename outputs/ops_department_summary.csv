@@ -1,7 +1,8 @@
-department,total_assignments,avg_turnaround_days,overdue_count,missing_count,overdue_rate_pct
-Bottoms,3799,5.58,791,193,20.8
-Dresses,6319,5.55,1281,312,20.3
-Intimate,1735,5.45,341,65,19.7
-Jackets,1032,5.67,225,63,21.8
-Tops,10468,5.49,2037,512,19.5
-Trend,119,5.39,18,1,15.1
+department,total_assignments,submitted_count,avg_turnaround_days,overdue_count,unsubmitted_count,missing_due_date_count,submitted_overdue_rate_pct
+Bottoms,3799,3620,5.52,781,179,0,21.6
+Dresses,6319,5987,5.61,1348,332,0,22.5
+Intimate,1735,1647,5.63,365,88,0,22.2
+Jackets,1032,990,5.44,194,42,0,19.6
+Tops,10468,9949,5.52,2104,519,0,21.1
+Trend,119,115,5.67,25,4,0,21.7
+Unknown,14,14,6.14,5,0,0,35.7
